@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "332619924374",
+    "project_id": "quecomemos-4220c",
+    "storage_bucket": "quecomemos-4220c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:332619924374:android:5670854b004b5285d453b7",
+        "android_client_info": {
+          "package_name": "quecomemos.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuxjG1zJ4u3z4HKznq0W4WwtuKegE7-is"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
